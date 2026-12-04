@@ -44,7 +44,6 @@ In this project, I used records of diabetes patients to answer these questions:
 | **Power BI Desktop** | Data model, DAX measures, 2-page dashboard |
 | **DAX** | KPIs, readmission rate, rate vs overall, dynamic drillthrough title |
 | **Power BI features** | Bookmarks (Overview / Detailed), drillthrough, slicers, conditional colours |
-| **GitHub** | SQL scripts, DAX list, screenshots, report file |
 
 ## Approach
 
